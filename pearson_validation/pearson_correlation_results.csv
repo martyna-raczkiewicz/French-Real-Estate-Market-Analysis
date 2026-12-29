@@ -1,0 +1,16 @@
+﻿Indicator X,Indicator Y,N - Python,N - Power BI,Pearson r - Python (3 d.p.),Pearson r - Power BI (3 d.p.),Difference,Validation Status (3 d.p.),P-value,P-value Holm,Correlation Strength,Direction,Statistical Significance,Statistical Significance (Holm)
+Health Score,Median Living Standard,94,94,0.011,0.011,2.5652034245891853e-07,Match,0.9127649201136983,1.0,Very weak,Positive,Not statistically significant,Not statistically significant
+Health Score,Median Price per m2,91,91,-0.141,-0.141,1.234212484990671e-07,Match,0.18393394802892077,1.0,Very weak,Negative,Not statistically significant,Not statistically significant
+Health Score,Poverty Rate,94,94,-0.061,-0.061,3.497298265917048e-07,Match,0.5578421871844684,1.0,Very weak,Negative,Not statistically significant,Not statistically significant
+Health Score,Transactions 2023,91,91,0.041,0.041,9.799863379816864e-08,Match,0.6983503663187682,1.0,Very weak,Positive,Not statistically significant,Not statistically significant
+Health Score,Unemployment Rate,94,94,-0.013,-0.013,1.3175892421384006e-07,Match,0.901401583237873,1.0,Very weak,Negative,Not statistically significant,Not statistically significant
+Median Living Standard,Median Price per m2,91,91,0.68,0.68,4.5401331105754394e-07,Match,1.255426444575952e-13,1.5065117334911425e-12,Strong,Positive,Statistically significant,Statistically significant
+Median Living Standard,Poverty Rate,94,94,-0.848,-0.848,3.373433711262308e-07,Match,4.712120912002066e-27,6.596969276802892e-26,Very strong,Negative,Statistically significant,Statistically significant
+Median Living Standard,Transactions 2023,91,91,0.387,0.387,2.54832641988223e-07,Match,0.00014943379170599759,0.0013449041253539783,Weak,Positive,Statistically significant,Statistically significant
+Median Living Standard,Unemployment Rate,94,94,-0.779,-0.779,6.510187511299392e-08,Match,2.5220397207984517e-20,3.278651637037987e-19,Strong,Negative,Statistically significant,Statistically significant
+Median Price per m2,Poverty Rate,91,91,-0.327,-0.327,3.0601505646155047e-07,Match,0.0015376036826314655,0.012300829461051724,Weak,Negative,Statistically significant,Statistically significant
+Median Price per m2,Transactions 2023,91,91,0.678,0.678,4.615673814267751e-07,Match,1.6412222878549116e-13,1.8053445166404027e-12,Strong,Positive,Statistically significant,Statistically significant
+Median Price per m2,Unemployment Rate,91,91,-0.451,-0.451,1.045224079510021e-07,Match,7.214036899158238e-06,7.214036899158238e-05,Moderate,Negative,Statistically significant,Statistically significant
+Poverty Rate,Transactions 2023,91,91,-0.067,-0.067,1.8330042400593882e-08,Match,0.5272233626885195,1.0,Very weak,Negative,Not statistically significant,Not statistically significant
+Poverty Rate,Unemployment Rate,94,94,0.865,0.865,3.4413840965807907e-07,Match,2.7543417434056465e-29,4.1315126151084695e-28,Very strong,Positive,Statistically significant,Statistically significant
+Unemployment Rate,Transactions 2023,91,91,-0.185,-0.185,2.1623890783528665e-07,Match,0.07861195961923996,0.5502837173346797,Very weak,Negative,Not statistically significant,Not statistically significant
