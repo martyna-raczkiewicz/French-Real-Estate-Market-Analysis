@@ -62,3 +62,9 @@ Detailed project documentation is available below:
 | [DAX Implementation](docs/dax_implementation.md) | Calculated tables, measures and calculation logic |
 | [Statistical Analysis](docs/statistical_analysis.md) | Pearson correlation methodology and Python validation |
 | [Dashboard Guide](docs/dashboard_guide.md) | Dashboard functionality, visuals and interactions |
+
+## Power BI Report
+
+The complete Power BI report is available for download:
+
+[Download Power BI Report (.pbix)](https://github.com/martyna-raczkiewicz/French-Real-Estate-Market-Analysis/releases/tag/v1.0.0)
