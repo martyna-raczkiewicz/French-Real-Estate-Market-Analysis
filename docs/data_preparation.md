@@ -142,7 +142,7 @@ A **Left Outer Join** connected `Dim_Commune[dep_code]` with `Dim_Department_Cap
 
 The original commune coordinates were retained as `commune_latitude` and `commune_longitude`; the capital coordinates were stored as `capital_latitude` and `capital_longitude`.
 
-### Haversine Function
+## Haversine Function
 
 The custom Power Query function `fn_Haversine` calculates the shortest distance over the Earth's spherical surface between a commune centre and its department capital, using their latitude and longitude coordinates.
 
