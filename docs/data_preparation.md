@@ -151,9 +151,7 @@ The Haversine formula is applied in three steps:
 **1. Calculate the intermediate value:**
 
 $$
-a = \sin^2\left(\frac{\Delta\varphi}{2}\right)
-+ \cos(\varphi_1)\cos(\varphi_2)
-\sin^2\left(\frac{\Delta\lambda}{2}\right)
+a = \sin^2\left(\frac{\Delta\varphi}{2}\right) + \cos(\varphi_1)\cos(\varphi_2)\sin^2\left(\frac{\Delta\lambda}{2}\right)
 $$
 
 **2. Calculate the angular distance:**
