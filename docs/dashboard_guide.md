@@ -28,7 +28,7 @@ The **Clear Filters** button resets the user-applied selections on the current p
 
 ### 2.1. Purpose
 
-The OVERVIEW dashboard presents the French residential property market at a glance. It brings together headline market indicators, price developments, transaction activity and selected property characteristics for the 2021–2025 period.
+The OVERVIEW dashboard presents the French residential property market at a glance. It brings together headline market indicators, price developments, transaction activity and selected property characteristics for the 2021-2025 period.
 
 The page is intended for an initial exploration of the market: users can review overall trends and then narrow the results by geography or urbanisation category.
 
